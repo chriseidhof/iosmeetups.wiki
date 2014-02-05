@@ -1,5 +1,7 @@
 ## Everywhere
 
+Please add your meetup. Preferably with a proper name and link.
+
 TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 ## Europe
