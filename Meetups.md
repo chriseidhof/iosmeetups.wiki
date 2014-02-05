@@ -42,7 +42,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 #### Barcelona
 
-* http://www.meetup.com/nsbarcelona/
+* [NSBarcelona](http://www.meetup.com/nsbarcelona/)
 
 #### Sevilla
 
