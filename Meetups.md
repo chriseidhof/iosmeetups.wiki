@@ -23,6 +23,9 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * http://cocoaheads.org/de/Osnabrück/
 
+#### Frankfurt
+
+* [CocoaHeads Frankfurt](https://www.facebook.com/groups/cocoaheads.frankfurt/)
 
 ### Poland
 
