@@ -1,1 +1,1 @@
-Welcome to the iosmeetups wiki! See [Meetups] for the meetups.
+Welcome to the iosmeetups wiki! See [[Meetups]] for the meetups.
