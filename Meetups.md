@@ -15,6 +15,10 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * http://cocoaheads.org/de/Hamburg/
 
+#### Hannover
+
+* http://cocoah.de
+
 ### UK
 
 #### London
