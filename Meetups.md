@@ -63,3 +63,9 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 #### Copenhagen
 
 * [Copenhagen Cocoa](http://www.meetup.com/CopenhagenCocoa/)
+
+### Brazil
+
+#### São Paulo
+
+* [NSCoder Night [self sp];](http://www.meetup.com/NSCoder-Night-self-SP/)
