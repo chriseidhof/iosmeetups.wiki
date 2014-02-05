@@ -45,7 +45,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * http://www.meetup.com/Lodz-w-iOS-luje/
 
-#### Cocoaheads Tricity
+#### Tricity (Gdańsk, Sopot, Gdynia)
 
 * https://www.facebook.com/CocoaHeadsTricity
 
