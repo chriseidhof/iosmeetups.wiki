@@ -1,6 +1,6 @@
 ## Everywhere
 
-* CocoaHeads: http://www.cocoaheads.org
+TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 ## Europe
 
