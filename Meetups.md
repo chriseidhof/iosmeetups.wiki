@@ -37,6 +37,18 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * http://www.meetup.com/CocoaHeads-Krakow/
 
+#### Wrocław
+
+* https://www.facebook.com/cocoaheadswro
+
+#### Łódź wiOSłuje
+
+* http://www.meetup.com/Lodz-w-iOS-luje/
+
+#### Cocoaheads Tricity
+
+* https://www.facebook.com/CocoaHeadsTricity
+
 ### UK
 
 #### London
