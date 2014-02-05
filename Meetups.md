@@ -13,7 +13,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 #### Hamburg
 
-* http://cocoaheads.org/de/Hamburg/
+* [CocoaHeads Hamburg](http://cocoaheads.org/de/Hamburg/)
 
 #### Hannover
 
