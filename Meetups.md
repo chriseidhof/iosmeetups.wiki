@@ -8,7 +8,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 #### Berlin
 
-* http://cocoaheads-berlin.github.io
+* [CocoaHeads Berlin](http://cocoaheads-berlin.github.io)
 * http://www.meetup.com/Berlin-iOS-User-Group/
 
 #### Hamburg
