@@ -28,3 +28,17 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 ### Netherlands
 
 * http://cocoaheads.nl
+
+### Spain
+
+#### Madrid
+
+* https://twitter.com/nscoder_mad
+
+#### Barcelona
+
+* http://www.meetup.com/nsbarcelona/
+
+#### Sevilla
+
+* https://twitter.com/nscoder_sev
