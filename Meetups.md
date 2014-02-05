@@ -46,4 +46,4 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 #### Sevilla
 
-* https://twitter.com/nscoder_sev
+* [NSCoder Sevilla](https://twitter.com/nscoder_sev)
