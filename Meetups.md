@@ -112,3 +112,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 #### Ottawa
 
 * [Ottawa CocoaHeads](http://cocoaheads.org/ca/OttawaGatineauOntario/)
+
+#### Montréal
+
+* [CocoaHeads Montréal](http://cocoaheadsmtl.com)
