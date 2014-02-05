@@ -92,3 +92,12 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 #### São Paulo
 
 * [NSCoder Night [self sp];](http://www.meetup.com/NSCoder-Night-self-SP/)
+
+## North America
+
+### USA
+
+#### New York, NY
+
+* [New York iOS Developer Meetup](http://www.meetup.com/new-york-ios-developer/)
+* [The Brooklyn iOS Developer Meetup](http://www.meetup.com/The-Brooklyn-iPhone-and-iPad-Developer-Meetup/)
