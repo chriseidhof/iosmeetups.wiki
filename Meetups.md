@@ -57,3 +57,9 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 #### Sevilla
 
 * [NSCoder Sevilla](https://twitter.com/nscoder_sev)
+
+### Denmark
+
+#### Copenhagen
+
+* [Copenhagen Cocoa](http://www.meetup.com/CopenhagenCocoa/)
