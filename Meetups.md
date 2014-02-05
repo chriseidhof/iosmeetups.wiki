@@ -6,6 +6,12 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 ## Europe
 
+### France
+
+#### Lyon
+
+* [CocoaHeads Lyon](http://cocoaheads.fr/lyon/)
+
 ### Germany
 
 #### Berlin
