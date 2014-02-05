@@ -19,6 +19,11 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * http://cocoah.de
 
+#### Osnabrück
+
+* http://cocoaheads.org/de/Osnabrück/
+
+
 ### UK
 
 #### London
