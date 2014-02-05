@@ -101,3 +101,4 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * [New York iOS Developer Meetup](http://www.meetup.com/new-york-ios-developer/)
 * [The Brooklyn iOS Developer Meetup](http://www.meetup.com/The-Brooklyn-iPhone-and-iPad-Developer-Meetup/)
+* [CocoaHeads NYC](http://www.cocoaheadsnyc.org/)
