@@ -24,6 +24,16 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 * http://cocoaheads.org/de/Osnabrück/
 
 
+### Poland
+
+#### Warsaw
+
+* http://mobile-warsaw.pl/
+
+#### Kraków
+
+* http://www.meetup.com/CocoaHeads-Krakow/
+
 ### UK
 
 #### London
