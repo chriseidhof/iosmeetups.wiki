@@ -38,7 +38,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 #### Madrid
 
-* https://twitter.com/nscoder_mad
+* [NSCoder Night Madrid](https://twitter.com/nscoder_mad)
 
 #### Barcelona
 
