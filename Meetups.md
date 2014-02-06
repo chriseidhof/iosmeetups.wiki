@@ -19,6 +19,10 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 * [CocoaHeads Berlin](http://cocoaheads-berlin.github.io)
 * http://www.meetup.com/Berlin-iOS-User-Group/
 
+#### Düsseldorf
+
+* [CocoaHeads Düsseldorf](https://twitter.com/cocoaheads_dus)
+
 #### Hamburg
 
 * [CocoaHeads Hamburg](http://cocoaheads.org/de/Hamburg/)
