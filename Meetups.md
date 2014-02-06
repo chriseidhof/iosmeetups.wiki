@@ -87,6 +87,10 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 * [NSBarcelona](http://www.meetup.com/nsbarcelona/)
 
+#### Valencia
+
+* [NSCoder Valencia](https://twitter.com/nscoder_vlc)
+
 #### Sevilla
 
 * [NSCoder Sevilla](https://twitter.com/nscoder_sev)
