@@ -6,6 +6,12 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 
 ## Europe
 
+### Belarus
+
+#### Minsk
+
+* [CocoaHeads Belarus](https://www.facebook.com/groups/iosby/)
+
 ### France
 
 #### Lyon
