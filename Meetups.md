@@ -72,6 +72,7 @@ TODO: add all the CocoaHeads meetups: http://www.cocoaheads.org
 #### London
 
 * [NSLondon](http://www.meetup.com/NSLondon/)
+* [NSCoderNight London](http://nscodernightlondon.com)
 
 ### Netherlands
 
