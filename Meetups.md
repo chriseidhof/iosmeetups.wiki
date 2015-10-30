@@ -27,6 +27,10 @@ TODO: add all the NSCoder Night meetups: http://nscodernight.com
 * [CocoaHeads Berlin](http://cocoaheads-berlin.github.io)
 * http://www.meetup.com/Berlin-iOS-User-Group/
 
+#### Aachen
+
+* [CocoaHeads Aachen](http://www.cocoaheads.de)
+
 #### Düsseldorf
 
 * [CocoaHeads Düsseldorf](https://twitter.com/cocoaheads_dus)
