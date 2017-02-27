@@ -136,6 +136,11 @@ TODO: add all the NSCoder Night meetups: http://nscodernight.com
 
 * [Austin iPhone Developer Group](http://www.meetup.com/Austin-iPhone-Developer-Group/)
 
+#### Washington, DC
+
+* [CocoaHeads DC](http://www.cocoaheadsdc.org/)
+* [Columbia iOS Development Meetup](https://www.meetup.com/Columbia-iOS-Development-Meetup/)
+
 ### Canada
 
 #### Toronto
