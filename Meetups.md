@@ -143,6 +143,9 @@ TODO: add all the NSCoder Night meetups: http://nscodernight.com
 #### Washington, DC
 
 * [CocoaHeads DC](http://www.cocoaheadsdc.org/)
+
+#### Columbia, MD
+
 * [Columbia iOS Development Meetup](https://www.meetup.com/Columbia-iOS-Development-Meetup/)
 
 ### Canada
